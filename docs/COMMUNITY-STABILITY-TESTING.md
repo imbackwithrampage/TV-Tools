@@ -1,6 +1,6 @@
 # Community stability update verification
 
-Run these checks with the debug APK, an Android phone, and at least one TV you can control. The debug app uses `com.tvtools.app.debug` and installs alongside the regular release. Record the APK SHA-256, phone and TV OS versions, connection mode, expected result, observed result, and elapsed time for connection checks. Use a disposable APK or split archive for install tests. Keep published logs free of pairing codes, Wi-Fi details, TV addresses, and personal paths.
+Run these checks with the debug APK, an Android phone, and at least one TV you can control. The debug app uses `com.imbackwithrampage.tvtools.debug` and installs alongside the regular release. Record the APK SHA-256, phone and TV OS versions, connection mode, expected result, observed result, and elapsed time for connection checks. Use a disposable APK or split archive for install tests. Keep published logs free of pairing codes, Wi-Fi details, TV addresses, and personal paths.
 
 ## Network switching and reconnection
 

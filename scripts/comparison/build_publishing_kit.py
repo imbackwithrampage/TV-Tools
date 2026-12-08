@@ -58,7 +58,7 @@ paragraph of every post.
 ## Before posting
 
 1. Re-read the subreddit rules and the pinned self-promotion megathread.
-2. Confirm https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6 resolves.
+2. Confirm https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6 resolves.
 3. Confirm the comparison page is live on `main` before linking it.
 4. Add alt text to every image: describe the screen, not the app name.
 5. Do not post in more than one venue on the same day.

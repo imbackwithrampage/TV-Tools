@@ -29,7 +29,7 @@ ADB identity format. See [Android app signing](https://developer.android.com/stu
 ## Owner steps
 
 1. **Require the release checks on GitHub.** Once the workflow changes are merged and a PR has completed
-   the checks, open the [branch protection settings](https://github.com/Avithegod2010/TV-Tools/settings/branches).
+   the checks, open the [branch protection settings](https://github.com/imbackwithrampage/TV-Tools/settings/branches).
    Edit the main branch rule and select the exact status names shown in the successful PR. Use
    [CI](CI.md) for the workflow names and lint handling.
 2. **Back up the release signing key offline.** Copy the existing password-protected keystore to
@@ -42,7 +42,7 @@ ADB identity format. See [Android app signing](https://developer.android.com/stu
    `gh release verify <tag>` and `gh release verify-asset <tag> <APK-path>`.
    [GitHub immutability settings](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/prevent-release-changes)
 
-The [private vulnerability report form](https://github.com/Avithegod2010/TV-Tools/security/advisories/new)
+The [private vulnerability report form](https://github.com/imbackwithrampage/TV-Tools/security/advisories/new)
 is enabled on GitHub. After merging, confirm the public issue chooser links to it and leave the form unsubmitted.
 
 ## Distribution
@@ -51,7 +51,7 @@ is enabled on GitHub. After merging, confirm the public issue chooser links to i
 | --- | --- |
 | GitHub beta and stable | Verify package and signer against the last release on that channel. Include the APK and its matching updater metadata. Confirm the stable release remains **Latest** while betas show **Pre-release**. |
 | F-Droid | Build with `-PdisableGithubUpdater` and inspect the final manifest for the absence of `REQUEST_INSTALL_PACKAGES` and the updater provider. F-Droid manages updates. See [F-Droid metadata](FDROID.md). |
-| Orion Store | Confirm update ownership, package and signer in the store dashboard before selecting a build variant. Use the [official launcher icon](https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/icon.png). Check the icon preview, current screenshots, listing links, release notes, and privacy text before submission. |
+| Orion Store | Confirm update ownership, package and signer in the store dashboard before selecting a build variant. Use the [official launcher icon](https://raw.githubusercontent.com/imbackwithrampage/TV-Tools/main/fastlane/metadata/android/en-US/images/icon.png). Check the icon preview, current screenshots, listing links, release notes, and privacy text before submission. |
 
 For each listing, describe that TV control uses the local network and GitHub builds with the updater contact
 GitHub. The app has no analytics. Diagnostic files are user-selected and exported on request. Recheck the

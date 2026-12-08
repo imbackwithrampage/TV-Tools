@@ -40,7 +40,7 @@ object DebloatSource {
 
     const val BUNDLED_LABEL = "cleanyourtv"
     const val BUNDLED_SOURCE_URL = "https://github.com/Gathin23/cleanyourtv"
-    const val HELP_URL = "https://github.com/Avithegod2010/TV-Tools/blob/main/docs/DEBLOAT-LISTS.md"
+    const val HELP_URL = "https://github.com/imbackwithrampage/TV-Tools/blob/main/docs/DEBLOAT-LISTS.md"
 
     internal const val INDEX_FILE = "index.json"
     private const val TIMEOUT_MS = 15_000

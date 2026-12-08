@@ -2,7 +2,7 @@
 <resources>
     <string name="announcement_beta_title">Tritt der TV Tools Telegram-Gruppe bei</string>
     <string name="announcement_beta_body">Dies ist ein Testhinweis. Tritt unserem Telegram-Kanal bei, um Beta-Builds zu verfolgen, Probleme zu melden und Feedback zu geben.</string>
-    <string name="announcement_beta_join">\@avithegod_github beitreten</string>
+    <string name="announcement_beta_join">github.com/imbackwithrampage/TV-Tools beitreten</string>
     <string name="announcement_close">Ankündigung ausblenden</string>
-    <string name="telegram_channel_handle">\@avithegod_github</string>
+    <string name="telegram_channel_handle">github.com/imbackwithrampage/TV-Tools</string>
 </resources>

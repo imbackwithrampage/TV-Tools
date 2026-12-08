@@ -56,7 +56,7 @@ internal object UpdatePolicy {
     const val MANIFEST_NAME = "tv-tools-update.json"
     const val MAX_MANIFEST_BYTES = 16L * 1024
     const val MAX_APK_BYTES = 250L * 1024 * 1024
-    private const val REPOSITORY = "Avithegod2010/TV-Tools"
+    private const val REPOSITORY = "imbackwithrampage/TV-Tools"
     private const val GITHUB = "https://github.com/$REPOSITORY"
     private val safeSegment = Regex("[A-Za-z0-9][A-Za-z0-9._-]{0,127}")
     private val sha256Pattern = Regex("[0-9a-fA-F]{64}")

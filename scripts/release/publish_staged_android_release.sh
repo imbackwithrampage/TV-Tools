@@ -21,8 +21,8 @@ case "$channel" in
 esac
 [[ "$source_sha" =~ ^[0-9a-f]{40}$ ]] || die "Provide a full commit SHA"
 [[ "$stage_id" =~ ^[1-9][0-9]{0,18}$ ]] || die "Provide a numeric staging release ID"
-[[ "$repository" == "Avithegod2010/TV-Tools" && "${GITHUB_REF:?}" == "refs/heads/main" ]] \
-  || die "Dispatch publication from Avithegod2010/TV-Tools main"
+[[ "$repository" == "imbackwithrampage/TV-Tools" && "${GITHUB_REF:?}" == "refs/heads/main" ]] \
+  || die "Dispatch publication from imbackwithrampage/TV-Tools main"
 
 work_dir="$(mktemp -d "${RUNNER_TEMP:-/tmp}/tv-tools-release.XXXXXXXX")"
 

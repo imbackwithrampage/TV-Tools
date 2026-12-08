@@ -2,8 +2,8 @@
   "schema": 1,
   "announcements": [
     {
-      "title": "Join the TV Tools Telegram group",
-      "message": "This is a testing prompt. Join our Telegram channel to follow beta builds, report issues, and send feedback: https://t.me/avithegod_github",
+      "title": "Join TV Tools Discussions",
+      "message": "Follow beta builds, report issues, and send feedback on GitHub Discussions: https://github.com/imbackwithrampage/TV-Tools/discussions",
       "publishedOn": "2026-12-03"
     }
   ]

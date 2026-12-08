@@ -662,7 +662,7 @@ def build_release_svg(data: dict, path: Path) -> tuple[int, int]:
 
     body.append(f'<rect x="56" y="{y + 24}" width="968" height="112" rx="20" fill="{PALETTE["panel"]}"/>')
     body.append(t("Download the signed APK", 88, y + 70, 20, PALETTE["muted"], 600))
-    body.append(t("github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6", 88, y + 106, 22, PALETTE["brand"], 600))
+    body.append(t("github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6", 88, y + 106, 22, PALETTE["brand"], 600))
     body.append(t("Free · MIT · no ads · no tracking · Android 8.0+", 56, y + 182, 19, PALETTE["muted"]))
     body.append(t("Made by Avi. Feedback and corrections welcome.", 56, y + 214, 19, PALETTE["muted"]))
 
@@ -733,7 +733,7 @@ SLIDES = [
         "title": "Free and open source",
         "title_lines": ["Free and", "open source"],
         "body": "TV Tools 2.2.6 is a translation release. Features landed in 2.2.5. Download the signed APK from GitHub.",
-        "bullets": ["github.com/Avithegod2010/TV-Tools", "Telegram: t.me/avithegod_github", "MIT licensed, corrections welcome"],
+        "bullets": ["github.com/imbackwithrampage/TV-Tools", "Telegram: github.com/imbackwithrampage/TV-Tools/discussions", "MIT licensed, corrections welcome"],
         "shot": "support.jpg",
         "caption": "Support, updates and project links",
     },
@@ -777,7 +777,7 @@ def build_slide_svg(data: dict, path: Path, slide: dict) -> tuple[int, int]:
 
     body.append(f'<line x1="56" y1="1252" x2="1024" y2="1252" stroke="{PALETTE["line"]}"/>')
     body.append(t(f"TV Tools {data['apps'][0]['version']} · {data['verificationDate']}", 56, 1288, 17, PALETTE["muted"], 600))
-    body.append(t("github.com/Avithegod2010/TV-Tools", 1024, 1288, 17, PALETTE["brand"], 600, "end"))
+    body.append(t("github.com/imbackwithrampage/TV-Tools", 1024, 1288, 17, PALETTE["brand"], 600, "end"))
     body.append(t("Free · MIT · no ads · no tracking", 56, 1316, 15, PALETTE["muted"]))
 
     path.write_text(svg_shell(width, height, body, f"TV Tools carousel slide: {slide['title']}"), encoding="utf-8")

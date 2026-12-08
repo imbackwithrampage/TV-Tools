@@ -999,9 +999,9 @@
     <string name="check_updates_on_startup_summary">Contacts GitHub when TV Tools opens. Off by default; updates are only downloaded when you tap Download.</string>
     <string name="community_hero_title">Let’s build TV Tools together.</string>
     <string name="community_hero_body">Share your ideas, report problems and help improve TV Tools for everyone.</string>
-    <string name="community_join_telegram">Join our Telegram community</string>
+    <string name="community_join_telegram">Join GitHub Discussions</string>
     <!-- Telegram group used for beta builds, bug reports and feedback. -->
-    <string name="telegram_channel_url">https://t.me/avithegod_github</string>
+    <string name="telegram_channel_url">https://github.com/imbackwithrampage/TV-Tools/discussions</string>
     <string name="community_feedback_development">Feedback &amp; development</string>
     <string name="community_support_project">Support the project</string>
     <string name="community_report_bug">Report a bug</string>

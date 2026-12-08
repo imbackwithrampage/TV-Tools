@@ -74,7 +74,7 @@ To run only the launch smoke test:
 
 ```bash
 ./gradlew connectedDebugAndroidTest \
-  -Pandroid.testInstrumentationRunnerArguments.class=com.tvtools.app.AppLaunchTest
+  -Pandroid.testInstrumentationRunnerArguments.class=com.imbackwithrampage.tvtools.AppLaunchTest
 ```
 
 The smoke test (`app/src/androidTest/java/com/tvtools/app/AppLaunchTest.kt`) accepts both

@@ -47,8 +47,8 @@ Categories:
   - System
 License: MIT
 AuthorName: TV Tools contributors
-SourceCode: https://github.com/Avithegod2010/TV-Tools
-IssueTracker: https://github.com/Avithegod2010/TV-Tools/issues
+SourceCode: https://github.com/imbackwithrampage/TV-Tools
+IssueTracker: https://github.com/imbackwithrampage/TV-Tools/issues
 AutoUpdateMode: Version
 UpdateCheckMode: Tags ^v[0-9]+(\.[0-9]+)+$
 CurrentVersion: '2.00'
@@ -92,16 +92,16 @@ There are no proprietary SDKs, no Google Play Services and no crash-reporting li
 
 1. Tag the release in this repository (for example `v1.8.0`) and make sure CI is green.
 2. Fork [fdroiddata](https://gitlab.com/fdroid/fdroiddata) on GitLab.
-3. Add `metadata/com.tvtools.app.yml` using the recipe above.
+3. Add `metadata/com.imbackwithrampage.tvtools.yml` using the recipe above.
 4. Validate locally with the F-Droid tools:
 
    ```bash
-   fdroid lint com.tvtools.app
-   fdroid build -v -l com.tvtools.app
+   fdroid lint com.imbackwithrampage.tvtools
+   fdroid build -v -l com.imbackwithrampage.tvtools
    ```
 
 5. Commit, push to your fork and open a merge request titled
-   `New app: TV Tools (com.tvtools.app)`.
+   `New app: TV Tools (com.imbackwithrampage.tvtools)`.
 6. Answer the reviewer questions. Typical requests are a reproducible-build check and a
    confirmation that the metadata matches the tagged source.
 

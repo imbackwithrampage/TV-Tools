@@ -1,6 +1,6 @@
 # TV Tools 1.95 on Samsung and Jio TV
 
-Use the signed 1.95 beta debug APK from the latest handoff. It installs as `com.tvtools.app.debug`. Update the existing debug app in place to check that your layout, saved TVs, and completed setup survive. Use a fresh Android profile or a spare test device to check the first-launch view separately.
+Use the signed 1.95 beta debug APK from the latest handoff. It installs as `com.imbackwithrampage.tvtools.debug`. Update the existing debug app in place to check that your layout, saved TVs, and completed setup survive. Use a fresh Android profile or a spare test device to check the first-launch view separately.
 
 ## Setup and language
 

@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.repository == 'Avithegod2010/TV-Tools' && github.ref == 'refs/heads/main'
+    if: github.repository == 'imbackwithrampage/TV-Tools' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

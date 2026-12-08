@@ -75,7 +75,7 @@ Versions before 1.2 were development milestones and were not published as signed
 - The remote fits on one screen without scrolling: the channel row is removed, secondary cards (now playing, app shortcuts, quick keys) moved to a "More" sheet, and custom app tiles sit under the volume row.
 - Home scrolls as one page, so the saved and discovered devices are always reachable.
 - Device information loads in one ADB round trip instead of six.
-- The Telegram link now points to @avithegod_github throughout the app.
+- The Telegram link now points to imbackwithrampage throughout the app.
 - Remote is a bottom-navigation destination; Shell and Installed Apps moved into the Tools feature list.
 - Large APKs use the acknowledged upload path with an on-TV size check and a size-aware install timeout.
 - Install and transfer errors are more specific (storage, invalid APK, signature, downgrade).
@@ -135,7 +135,7 @@ Versions before 1.2 were development milestones and were not published as signed
 - Recover interrupted ADB sessions while the app is in use with bounded retries and a manual reconnect option.
 - Keep music uploads and playback attached to the selected TV while showing transfer progress.
 
-Thanks to [Zidar05](https://github.com/Avithegod2010/TV-Tools/issues/11) for daily testing and reporting connection, installer, and localization improvements.
+Thanks to [Zidar05](https://github.com/imbackwithrampage/TV-Tools/issues/11) for daily testing and reporting connection, installer, and localization improvements.
 
 ## [1.9.0] — 2026-11-15
 

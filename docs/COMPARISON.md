@@ -265,7 +265,7 @@ TV Tools is MIT licensed. Tellyscope is GPL-3.0; its debloat data repository, [t
 
 ## Corrections
 
-If a row is wrong, out of date, or unfair to a project, please [open an issue](https://github.com/Avithegod2010/TV-Tools/issues) with the source that shows the correct behaviour. Corrections are applied to `docs/comparison/data.json` and everything else is regenerated from it.
+If a row is wrong, out of date, or unfair to a project, please [open an issue](https://github.com/imbackwithrampage/TV-Tools/issues) with the source that shows the correct behaviour. Corrections are applied to `docs/comparison/data.json` and everything else is regenerated from it.
 
 ## Totals
 
@@ -277,12 +277,12 @@ Evidence used by the comparison, last checked 2026-12-07. This file is generated
 
 | Ref | Source | Publisher | Type | Used for |
 | --- | --- | --- | --- | --- |
-| <a id="s1"></a>[s1] | [TV Tools README (v2.2.6)](https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/README.md) | TV Tools repository | Primary | Documented features, pairing steps, privacy statement and links. |
-| <a id="s2"></a>[s2] | [TV Tools changelog (2.2.5 and 2.2.6)](https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/CHANGELOG.md) | TV Tools repository | Primary | Feature additions in 2.2.5 and the translation-only scope of 2.2.6. |
-| <a id="s3"></a>[s3] | [TV Tools guide (feature catalogue)](https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/GUIDE.md) | TV Tools repository | Primary | Detailed feature list. Older than the README, so used only where it matches current code. |
-| <a id="s4"></a>[s4] | [TV Tools source tree (v2.2.6)](https://github.com/Avithegod2010/TV-Tools/tree/v2.2.6) | TV Tools repository | Primary | Confirming that named screens and services exist in the tagged source. |
-| <a id="s5"></a>[s5] | [TV Tools debloat documentation](https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/docs/DEBLOAT.md) | TV Tools repository | Primary | Debloat lists, protected packages, history and restore behaviour. |
-| <a id="s6"></a>[s6] | [TV Tools 2.2.6 release](https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6) | GitHub | Primary | Release date and signed APK artefact. |
+| <a id="s1"></a>[s1] | [TV Tools README (v2.2.6)](https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/README.md) | TV Tools repository | Primary | Documented features, pairing steps, privacy statement and links. |
+| <a id="s2"></a>[s2] | [TV Tools changelog (2.2.5 and 2.2.6)](https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/CHANGELOG.md) | TV Tools repository | Primary | Feature additions in 2.2.5 and the translation-only scope of 2.2.6. |
+| <a id="s3"></a>[s3] | [TV Tools guide (feature catalogue)](https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/GUIDE.md) | TV Tools repository | Primary | Detailed feature list. Older than the README, so used only where it matches current code. |
+| <a id="s4"></a>[s4] | [TV Tools source tree (v2.2.6)](https://github.com/imbackwithrampage/TV-Tools/tree/v2.2.6) | TV Tools repository | Primary | Confirming that named screens and services exist in the tagged source. |
+| <a id="s5"></a>[s5] | [TV Tools debloat documentation](https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/docs/DEBLOAT.md) | TV Tools repository | Primary | Debloat lists, protected packages, history and restore behaviour. |
+| <a id="s6"></a>[s6] | [TV Tools 2.2.6 release](https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6) | GitHub | Primary | Release date and signed APK artefact. |
 | <a id="s7"></a>[s7] | [atvTools official site](https://atvtools.app/) | tvDev | Primary | Feature list, Android versus iOS matrix and version numbers. |
 | <a id="s8"></a>[s8] | [atvTools privacy policy](https://atvtools.app/privacy.html) | tvDev | Primary | Android crash reporting, iOS data handling and pricing model. |
 | <a id="s9"></a>[s9] | [atvTools on Google Play](https://play.google.com/store/apps/details?id=dev.vodik7.atvtools) | Google | Primary | Ad-supported listing, in-app purchases, Data safety panel and update date. |

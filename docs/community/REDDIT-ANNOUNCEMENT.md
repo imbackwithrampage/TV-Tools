@@ -38,14 +38,14 @@ It does the jobs you would otherwise need `adb` on a laptop for:
 
 **Download**
 
-GitHub: https://github.com/Avithegod2010/TV-Tools
-Latest release: https://github.com/Avithegod2010/TV-Tools/releases/latest
-This release: https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6
-Telegram: https://t.me/avithegod_github
+GitHub: https://github.com/imbackwithrampage/TV-Tools
+Latest release: https://github.com/imbackwithrampage/TV-Tools/releases/latest
+This release: https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6
+Telegram: https://github.com/imbackwithrampage/TV-Tools/discussions
 
 Free, MIT licensed, no ads, no tracking. If something is wrong or missing, tell me here or open an issue — I read both.
 
-I also compared TV Tools with two other ADB toolboxes, atvTools and Tellyscope, row by row, and published the sources with it: https://github.com/Avithegod2010/TV-Tools/blob/main/docs/COMPARISON.md
+I also compared TV Tools with two other ADB toolboxes, atvTools and Tellyscope, row by row, and published the sources with it: https://github.com/imbackwithrampage/TV-Tools/blob/main/docs/COMPARISON.md
 
 ---
 

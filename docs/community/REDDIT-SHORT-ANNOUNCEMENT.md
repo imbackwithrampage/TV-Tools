@@ -12,8 +12,8 @@ What it does: remote with D-pad, touchpad, pointer, gamepad and macros; APK and 
 
 Android 8.0+, no ads, no tracking, MIT licensed.
 
-GitHub: https://github.com/Avithegod2010/TV-Tools
-Release: https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6
-Telegram: https://t.me/avithegod_github
+GitHub: https://github.com/imbackwithrampage/TV-Tools
+Release: https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6
+Telegram: https://github.com/imbackwithrampage/TV-Tools/discussions
 
 Happy to answer questions. If you try it, tell me what breaks — that is more useful than a star.

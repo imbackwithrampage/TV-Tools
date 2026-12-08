@@ -16,7 +16,7 @@ The app only sends ADB commands the TV already accepts. Debloat is the risky par
 
 ## "How is this different from atvTools?"
 
-atvTools has an iPhone app and a very polished cross-platform client; TV Tools is Android only. TV Tools adds rooms and groups, scheduled Wake-on-LAN, a remote layout editor with per-TV looks, install progress, backups and a wider set of maintenance tools. atvTools also offers uninstall for pre-installed apps, which TV Tools deliberately does not do in its debloat flow. There is a sourced comparison: https://github.com/Avithegod2010/TV-Tools/blob/main/docs/COMPARISON.md
+atvTools has an iPhone app and a very polished cross-platform client; TV Tools is Android only. TV Tools adds rooms and groups, scheduled Wake-on-LAN, a remote layout editor with per-TV looks, install progress, backups and a wider set of maintenance tools. atvTools also offers uninstall for pre-installed apps, which TV Tools deliberately does not do in its debloat flow. There is a sourced comparison: https://github.com/imbackwithrampage/TV-Tools/blob/main/docs/COMPARISON.md
 
 ## "How is this different from Tellyscope?"
 
@@ -36,7 +36,7 @@ It is distributed as a signed APK on GitHub, and Obtainium can keep it updated. 
 
 ## "Does it collect anything?"
 
-No analytics, no telemetry, no ads, no account. The ADB key stays on the phone. The only network calls are to your TV, plus an update check that is off by default. [Security policy](https://github.com/Avithegod2010/TV-Tools/blob/main/SECURITY.md)
+No analytics, no telemetry, no ads, no account. The ADB key stays on the phone. The only network calls are to your TV, plus an update check that is off by default. [Security policy](https://github.com/imbackwithrampage/TV-Tools/blob/main/SECURITY.md)
 
 ## "The translation is wrong in my language"
 

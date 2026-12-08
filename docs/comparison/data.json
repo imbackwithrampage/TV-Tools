@@ -14,8 +14,8 @@
       "price": "Free, open source",
       "pricingNote": "MIT licence. No ads and no paid tier.",
       "license": "MIT",
-      "url": "https://github.com/Avithegod2010/TV-Tools",
-      "releaseUrl": "https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6",
+      "url": "https://github.com/imbackwithrampage/TV-Tools",
+      "releaseUrl": "https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6",
       "affiliation": "This repository"
     },
     {
@@ -115,7 +115,7 @@
       "id": "tv-readme",
       "title": "TV Tools README (v2.2.6)",
       "publisher": "TV Tools repository",
-      "url": "https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/README.md",
+      "url": "https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/README.md",
       "kind": "Primary",
       "usedFor": "Documented features, pairing steps, privacy statement and links."
     },
@@ -123,7 +123,7 @@
       "id": "tv-changelog",
       "title": "TV Tools changelog (2.2.5 and 2.2.6)",
       "publisher": "TV Tools repository",
-      "url": "https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/CHANGELOG.md",
+      "url": "https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/CHANGELOG.md",
       "kind": "Primary",
       "usedFor": "Feature additions in 2.2.5 and the translation-only scope of 2.2.6."
     },
@@ -131,7 +131,7 @@
       "id": "tv-guide",
       "title": "TV Tools guide (feature catalogue)",
       "publisher": "TV Tools repository",
-      "url": "https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/GUIDE.md",
+      "url": "https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/GUIDE.md",
       "kind": "Primary",
       "usedFor": "Detailed feature list. Older than the README, so used only where it matches current code."
     },
@@ -139,7 +139,7 @@
       "id": "tv-source",
       "title": "TV Tools source tree (v2.2.6)",
       "publisher": "TV Tools repository",
-      "url": "https://github.com/Avithegod2010/TV-Tools/tree/v2.2.6",
+      "url": "https://github.com/imbackwithrampage/TV-Tools/tree/v2.2.6",
       "kind": "Primary",
       "usedFor": "Confirming that named screens and services exist in the tagged source."
     },
@@ -147,7 +147,7 @@
       "id": "tv-debloat-doc",
       "title": "TV Tools debloat documentation",
       "publisher": "TV Tools repository",
-      "url": "https://github.com/Avithegod2010/TV-Tools/blob/v2.2.6/docs/DEBLOAT.md",
+      "url": "https://github.com/imbackwithrampage/TV-Tools/blob/v2.2.6/docs/DEBLOAT.md",
       "kind": "Primary",
       "usedFor": "Debloat lists, protected packages, history and restore behaviour."
     },
@@ -155,7 +155,7 @@
       "id": "tv-release",
       "title": "TV Tools 2.2.6 release",
       "publisher": "GitHub",
-      "url": "https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6",
+      "url": "https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6",
       "kind": "Primary",
       "usedFor": "Release date and signed APK artefact."
     },

@@ -14,17 +14,17 @@
   <img src="https://img.shields.io/badge/root-not%20needed-2F6F6B?style=flat-square" alt="No root needed">
   <img src="https://img.shields.io/badge/languages-6-2F6F6B?style=flat-square" alt="6 languages">
   <img src="https://img.shields.io/badge/license-MIT-2F6F6B?style=flat-square" alt="MIT license">
-  <img src="https://img.shields.io/github/v/release/Avithegod2010/TV-Tools?style=flat-square&color=2F6F6B&label=release" alt="Latest release">
+  <img src="https://img.shields.io/github/v/release/imbackwithrampage/TV-Tools?style=flat-square&color=2F6F6B&label=release" alt="Latest release">
 </p>
 
 <p>
-  <a href="https://github.com/Avithegod2010/TV-Tools/releases/latest"><img src="https://img.shields.io/badge/Get_it_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Get it on GitHub"></a>
-  <a href="obtainium://add/https://github.com/Avithegod2010/TV-Tools"><img src="https://img.shields.io/badge/Get_it_on-Obtainium-5C2D91?style=for-the-badge" alt="Get it on Obtainium"></a>
+  <a href="https://github.com/imbackwithrampage/TV-Tools/releases/latest"><img src="https://img.shields.io/badge/Get_it_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Get it on GitHub"></a>
+  <a href="obtainium://add/https://github.com/imbackwithrampage/TV-Tools"><img src="https://img.shields.io/badge/Get_it_on-Obtainium-5C2D91?style=for-the-badge" alt="Get it on Obtainium"></a>
 </p>
 
-<p><a href="https://github.com/Avithegod2010/TV-Tools/releases/latest">Download the latest signed APK →</a></p>
+<p><a href="https://github.com/imbackwithrampage/TV-Tools/releases/latest">Download the latest signed APK →</a></p>
 
-<p><sub><a href="#pair-your-tv">Pair your TV</a> · <a href="#screenshots">Screenshots</a> · <a href="#compare-android-tv-toolboxes">Compare</a> · <a href="https://github.com/Avithegod2010/TV-Tools/releases">Release notes</a></sub></p>
+<p><sub><a href="#pair-your-tv">Pair your TV</a> · <a href="#screenshots">Screenshots</a> · <a href="#compare-android-tv-toolboxes">Compare</a> · <a href="https://github.com/imbackwithrampage/TV-Tools/releases">Release notes</a></sub></p>
 
 </div>
 
@@ -118,7 +118,7 @@ Choose a D-pad, a touchpad, a pointer or a game controller, then tune size, layo
 
 TV Tools is one of several apps that manage an Android TV over ADB. The table below is a short, checked summary of where each one is strong. It is generated from [the comparison dataset](docs/comparison/data.json), so the README and the [full comparison](docs/COMPARISON.md) cannot drift apart.
 
-| Feature | [TV Tools](https://github.com/Avithegod2010/TV-Tools) | [atvTools](https://atvtools.app/) | [Tellyscope](https://github.com/man15h/tellyscope) |
+| Feature | [TV Tools](https://github.com/imbackwithrampage/TV-Tools) | [atvTools](https://atvtools.app/) | [Tellyscope](https://github.com/man15h/tellyscope) |
 | --- | :---: | :---: | :---: |
 | **iPhone and iPad app** | ○ No | ● Yes | ○ No |
 | **Free to use** | ● Yes | ◐ Partial | ● Yes |
@@ -284,7 +284,7 @@ The compact table above is a selection. Notes and evidence for every row are in 
 
 **Strengths, briefly.** atvTools is the only one of the three with a native iPhone and iPad app, and it has the widest install-format coverage. Tellyscope has the most conservative debloat workflow: disable-only, protected packages, per-TV history and a one-tap reset. TV Tools focuses on the whole workflow around the TV — rooms and groups, scheduled Wake-on-LAN, a deeply customisable remote, interactive mirroring, install progress and maintenance tools in one app.
 
-Verified 2026-12-07 against TV Tools 2.2.6, atvTools 1.3.2 Android / 1.7.1 iOS and Tellyscope 0.17.0. TV Tools is developed by Avi, who maintains this repository; the other two apps are independent projects. If something here is out of date or unfair, please [open an issue](https://github.com/Avithegod2010/TV-Tools/issues) — corrections are welcome and will be applied to the dataset.
+Verified 2026-12-07 against TV Tools 2.2.6, atvTools 1.3.2 Android / 1.7.1 iOS and Tellyscope 0.17.0. TV Tools is maintained by Sunil Sachindar S A (imbackwithrampage); the other two apps are independent projects. If something here is out of date or unfair, please [open an issue](https://github.com/imbackwithrampage/TV-Tools/issues) — corrections are welcome and will be applied to the dataset.
 
 [Full comparison and methodology →](docs/COMPARISON.md)
 

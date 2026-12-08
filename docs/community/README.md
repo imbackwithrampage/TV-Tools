@@ -14,7 +14,7 @@ Everything here is a draft. Nothing has been posted, scheduled or automated.
 ## Before posting
 
 1. Read `REDDIT-PUBLISHING-GUIDE.md` and the subreddit's current rules.
-2. Confirm the release link works: https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6
+2. Confirm the release link works: https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6
 3. Use the exported PNGs in `docs/branding/` — do not upload SVG.
 4. Add alt text to every image.
 5. Keep the developer disclosure in the first line.

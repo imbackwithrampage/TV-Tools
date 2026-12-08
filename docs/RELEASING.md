@@ -8,11 +8,11 @@ GitHub Releases hosts both channels. The stable release stays under **Latest**. 
 
 | Channel | Gradle task | Android package | Git tag |
 | --- | --- | --- | --- |
-| Beta | `assembleBeta` | `com.tvtools.app.beta` | `v<versionName>-beta.<versionCode>` |
-| Stable | `assembleRelease` | `com.tvtools.app` | `v<versionName>` |
+| Beta | `assembleBeta` | `com.imbackwithrampage.tvtools.beta` | `v<versionName>-beta.<versionCode>` |
+| Stable | `assembleRelease` | `com.imbackwithrampage.tvtools` | `v<versionName>` |
 
 The first published beta tag is `v1.95-beta.15`. Debug builds
-use `com.tvtools.app.debug` for local development. Beta and stable can be installed side by side.
+use `com.imbackwithrampage.tvtools.debug` for local development. Beta and stable can be installed side by side.
 
 ## Helping people with older installs update
 
@@ -81,7 +81,7 @@ From Git Bash or another Bash shell, create and push the final Git tag at the ex
 to build the APK. The example assumes that `dist/beta-notes.md` contains the release notes.
 
 ```bash
-REPO=Avithegod2010/TV-Tools
+REPO=imbackwithrampage/TV-Tools
 TAG=v1.95-beta.15
 SHA="$(git rev-parse HEAD)"
 APK="dist/$TAG/TV-Tools-$TAG.apk"

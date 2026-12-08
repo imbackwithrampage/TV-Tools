@@ -19,7 +19,7 @@ Do not post to several subreddits on the same day with the same text. Space post
 - [ ] The account has some history in the subreddit, not a brand-new account.
 - [ ] You have read the current rules and the pinned megathread.
 - [ ] The version in the draft matches the release being announced (`2.2.6`).
-- [ ] The release link resolves: https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.2.6
+- [ ] The release link resolves: https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.2.6
 - [ ] The comparison link resolves after the docs branch is merged.
 - [ ] Images are exported and legible at phone size.
 - [ ] The first line of the post says you are the developer.

@@ -85,7 +85,7 @@ import com.tvtools.app.R
 import com.tvtools.app.ui.common.BrandMark
 import kotlinx.coroutines.launch
 
-private const val GitHub = "https://github.com/Avithegod2010"
+private const val GitHub = "https://github.com/imbackwithrampage"
 private const val Project = "$GitHub/TV-Tools"
 private const val BugReport = "$Project/issues/new?template=bug_report.yml"
 private const val FeatureRequest = "$Project/issues/new?template=feature_request.yml"

@@ -3,14 +3,14 @@
 ## Supported versions
 
 Security fixes target the latest stable release and the active beta. See the
-[release list](https://github.com/Avithegod2010/TV-Tools/releases) for the current versions.
+[release list](https://github.com/imbackwithrampage/TV-Tools/releases) for the current versions.
 
 ## Reporting a vulnerability
 
 Please **do not open a public issue** for security problems.
 
 Use GitHub's private reporting: **Security → Advisories → Report a vulnerability**
-(<https://github.com/Avithegod2010/TV-Tools/security/advisories/new>).
+(<https://github.com/imbackwithrampage/TV-Tools/security/advisories/new>).
 
 Include:
 

@@ -8,7 +8,7 @@
 
 I maintain TV Tools, one of the three apps below, so treat this as a developer's comparison rather than a neutral review. I wrote it because the usual "best Android TV app" lists compare screenshots, not behaviour. Every row here is backed by each project's own README, changelog, store listing or source code, and anything a project did not document is marked Unknown instead of being scored as missing.
 
-Full version with methodology, 80 rows and 14 sources: https://github.com/Avithegod2010/TV-Tools/blob/main/docs/COMPARISON.md
+Full version with methodology, 80 rows and 14 sources: https://github.com/imbackwithrampage/TV-Tools/blob/main/docs/COMPARISON.md
 
 | | TV Tools | atvTools | Tellyscope |
 | --- | :--: | :--: | :--: |
@@ -34,7 +34,7 @@ None of the three is "best". They are built around different ideas, and a higher
 
 **Corrections welcome.** If a row is wrong, link the source and I will fix the dataset and regenerate the page. The dataset is in the repo, so the README table, the full page and the graphics cannot drift apart.
 
-GitHub: https://github.com/Avithegod2010/TV-Tools
+GitHub: https://github.com/imbackwithrampage/TV-Tools
 
 ---
 

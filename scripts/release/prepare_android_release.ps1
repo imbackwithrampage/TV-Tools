@@ -76,7 +76,7 @@ if ($versionCode -gt 2100000000) {
     throw 'APK versionCode exceeds the supported range.'
 }
 
-$expectedPackage = 'com.tvtools.app'
+$expectedPackage = 'com.imbackwithrampage.tvtools'
 $expectedTag = "v$versionName"
 if ($Channel -eq 'beta') {
     $expectedPackage += '.beta'

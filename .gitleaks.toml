@@ -1,4 +1,4 @@
-# Gitleaks configuration — Avithegod2010
+# Gitleaks configuration — imbackwithrampage
 #
 # Extends the upstream default rule set and adds rules for the credential
 # families this account actually uses: Telegram bot/MTProto credentials,
@@ -12,7 +12,7 @@
 #
 # Reference: https://github.com/gitleaks/gitleaks#configuration
 
-title = "Avithegod2010 secret scanning policy"
+title = "imbackwithrampage secret scanning policy"
 
 [extend]
 # Inherit every rule shipped with the pinned gitleaks release.

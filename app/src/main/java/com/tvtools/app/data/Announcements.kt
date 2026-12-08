@@ -20,10 +20,10 @@ data class LocalAnnouncement(
 /** Local beta test announcement. A future remote feed can replace it. */
 val BETA_TEST_ANNOUNCEMENT = LocalAnnouncement(
     id = "beta-telegram-test-1",
-    title = "Join the TV Tools Telegram group",
-    body = "This is a testing prompt. Join our Telegram channel to follow beta builds, report issues, and send feedback.",
-    url = "https://t.me/avithegod_github",
-    urlLabel = "Join @avithegod_github",
+    title = "Join TV Tools Discussions",
+    body = "Follow beta builds, report issues, and send feedback on GitHub Discussions.",
+    url = "https://github.com/imbackwithrampage/TV-Tools/discussions",
+    urlLabel = "Open GitHub Discussions",
 )
 
 /** Beta builds only: the announcement is absent from stable builds. */

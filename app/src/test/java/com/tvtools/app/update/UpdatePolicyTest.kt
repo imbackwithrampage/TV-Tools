@@ -50,7 +50,7 @@ class UpdatePolicyTest {
     @Test
     fun stableUpgradeMustMatchTheTaggedVersionAndIncreaseTheInstalledCode() {
         val stableTag = "v2.00"
-        val stablePackage = "com.tvtools.app"
+        val stablePackage = "com.imbackwithrampage.tvtools"
         val entry = release(apk.copy(url = apk.url.replace("/$tag/", "/$stableTag/")))
             .copy(tag = stableTag, prerelease = false)
         val metadata = manifest.copy(
@@ -79,7 +79,7 @@ class UpdatePolicyTest {
         }
         expectMetadataFailure { candidate(metadata = manifest.copy(apk = "../$apkName")) }
         expectMetadataFailure { candidate(metadata = manifest.copy(apk = "another.apk")) }
-        expectMetadataFailure { candidate(metadata = manifest.copy(packageId = "com.tvtools.app")) }
+        expectMetadataFailure { candidate(metadata = manifest.copy(packageId = "com.imbackwithrampage.tvtools")) }
         expectMetadataFailure { candidate(metadata = manifest.copy(sha256 = "abc")) }
         expectMetadataFailure { candidate(entry = release(apk.copy(state = "new"))) }
         expectMetadataFailure { candidate(entry = release(apk.copy(sizeBytes = UpdatePolicy.MAX_APK_BYTES + 1))) }
@@ -106,7 +106,7 @@ class UpdatePolicyTest {
             "https://github.com/Other/Other/releases/download/v2/other.apk",
             "https://release-assets.githubusercontent.com/a#fragment",
             "file:///sdcard/local.apk",
-            "/Avithegod2010/TV-Tools/releases/download/$tag/$apkName",
+            "/imbackwithrampage/TV-Tools/releases/download/$tag/$apkName",
         )
         for (location in rejected) {
             assertNull(location, UpdatePolicy.cdnRedirect(initial, location))
@@ -131,7 +131,7 @@ class UpdatePolicyTest {
 
         assertTrue(check())
         assertFalse(check(code = 16L))
-        assertFalse(check(archivePackage = "com.tvtools.app"))
+        assertFalse(check(archivePackage = "com.imbackwithrampage.tvtools"))
         assertFalse(check(archiveName = "1.96"))
         assertFalse(check(archiveSigners = setOf("other-cert")))
         assertFalse(check(archiveSigners = signers + "extra-cert"))
@@ -189,9 +189,9 @@ class UpdatePolicyTest {
         )
 
     private val tag = "v1.95-beta.15"
-    private val betaPackage = "com.tvtools.app.beta"
+    private val betaPackage = "com.imbackwithrampage.tvtools.beta"
     private val apkName = "tv-tools-1.95-beta.apk"
-    private val baseAssetUrl = "https://github.com/Avithegod2010/TV-Tools/releases/download/$tag"
+    private val baseAssetUrl = "https://github.com/imbackwithrampage/TV-Tools/releases/download/$tag"
     private val apk = ReleaseAsset(apkName, "$baseAssetUrl/$apkName", 25_000L, "uploaded")
     private val metadataAsset = ReleaseAsset(
         UpdatePolicy.MANIFEST_NAME,

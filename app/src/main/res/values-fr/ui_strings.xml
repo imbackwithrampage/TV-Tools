@@ -1007,7 +1007,7 @@
     <string name="community_hero_title">Construisons TV Tools ensemble.</string>
     <string name="community_hero_body">Partagez vos idées, signalez les problèmes et aidez à améliorer TV Tools pour tous.</string>
     <string name="community_join_telegram">Rejoignez notre communauté Telegram</string>
-    <string name="telegram_channel_url">https://t.me/avithegod_github</string>
+    <string name="telegram_channel_url">https://github.com/imbackwithrampage/TV-Tools/discussions</string>
     <string name="community_feedback_development">Retours et développement</string>
     <string name="community_support_project">Soutenir le projet</string>
     <string name="community_report_bug">Signaler un bug</string>

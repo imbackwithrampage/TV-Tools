@@ -2,7 +2,7 @@
 
 Search conducted on **29 November 2026 (IST)**. The scope includes India, the United States, the European Union, France, the United Kingdom, Canada, and WIPO's international collection. It also covers Google Play, the Apple App Store, and software distribution sites.
 
-Keep **TV Tools** and `com.tvtools.app` for the private 1.95 review. Choose a more distinctive display name before a wider public launch. “TV Tools” clearly describes a TV utility, which makes the name easy to understand and hard to find by itself. The strongest collision found is TECSOFT’s longstanding **TVTools** software, including its active Android distribution. Registration status and the legal outcome of any dispute remain unresolved. [TECSOFT product history](https://www.tvtools.fr/notre-histoire/), [USPTO guidance on strong marks](https://www.uspto.gov/trademarks/basics/strong-trademarks)
+Keep **TV Tools** and `com.imbackwithrampage.tvtools` for the private 1.95 review. Choose a more distinctive display name before a wider public launch. “TV Tools” clearly describes a TV utility, which makes the name easy to understand and hard to find by itself. The strongest collision found is TECSOFT’s longstanding **TVTools** software, including its active Android distribution. Registration status and the legal outcome of any dispute remain unresolved. [TECSOFT product history](https://www.tvtools.fr/notre-histoire/), [USPTO guidance on strong marks](https://www.uspto.gov/trademarks/basics/strong-trademarks)
 
 ## Store and software matches
 

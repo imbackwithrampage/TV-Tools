@@ -17,7 +17,7 @@ android {
     val githubUpdates = !project.hasProperty("disableGithubUpdater")
 
     defaultConfig {
-        applicationId = "com.tvtools.app"
+        applicationId = "com.imbackwithrampage.tvtools"
         minSdk = 26
         targetSdk = 35
         versionCode = 21

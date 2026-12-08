@@ -26,7 +26,7 @@ internal data class Announcement(
 /** A public, read-only feed. Requests start when the Announcements screen opens or refreshes. */
 internal object AnnouncementFeed {
     private const val url =
-        "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/announcements.json"
+        "https://raw.githubusercontent.com/imbackwithrampage/TV-Tools/main/announcements.json"
     internal const val maxBytes = 64 * 1024
     private const val maxEntries = 20
     private val datePattern = Regex("[0-9]{4}-[0-9]{2}-[0-9]{2}")

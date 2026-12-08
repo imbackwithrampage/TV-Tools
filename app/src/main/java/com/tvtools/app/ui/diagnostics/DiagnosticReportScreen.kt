@@ -57,7 +57,7 @@ import com.tvtools.app.R
 import kotlinx.coroutines.launch
 
 private const val BUG_REPORT_PAGE =
-    "https://github.com/Avithegod2010/TV-Tools/issues/new?template=bug_report.yml"
+    "https://github.com/imbackwithrampage/TV-Tools/issues/new?template=bug_report.yml"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

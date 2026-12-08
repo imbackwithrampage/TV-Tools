@@ -64,10 +64,10 @@ class StartupUpdateCheckTest {
         versionCode = 22,
         releaseNotes = "",
         sizeBytes = 1024,
-        releaseUrl = "https://github.com/Avithegod2010/TV-Tools/releases/tag/v2.01",
-        assetUrl = URI.create("https://github.com/Avithegod2010/TV-Tools/releases/download/v2.01/TV-Tools.apk"),
+        releaseUrl = "https://github.com/imbackwithrampage/TV-Tools/releases/tag/v2.01",
+        assetUrl = URI.create("https://github.com/imbackwithrampage/TV-Tools/releases/download/v2.01/TV-Tools.apk"),
         sha256 = "0".repeat(64),
-        packageId = "com.tvtools.app",
+        packageId = "com.imbackwithrampage.tvtools",
         channel = UpdateChannel.STABLE,
     )
 }
