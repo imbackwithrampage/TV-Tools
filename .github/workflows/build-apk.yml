@@ -1,30 +1,26 @@
-name: Build APK
+name: Build and Release Signed APK
 
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
     inputs:
-      build_type:
-        description: APK variant to build
+      publish_release:
+        description: Publish signed APK to GitHub Release
         required: false
-        default: all
-        type: choice
-        options:
-          - all
-          - debug
-          - release-unsigned
+        default: true
+        type: boolean
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: build-apk-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  build-apk:
-    name: Build Android APK
+  build-and-release:
+    name: Build & Release Signed APK
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -54,32 +50,104 @@ jobs:
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" "platform-tools"
 
-      - name: Build Debug APK
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.build_type == 'all' || inputs.build_type == 'debug' }}
-        run: >-
-          ./gradlew assembleDebug --stacktrace --console=plain
-          -Dorg.gradle.jvmargs="-Xmx2g -XX:MaxMetaspaceSize=512m -Dfile.encoding=UTF-8"
+      - name: Configure release signing keystore
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$RELEASE_KEYSTORE_BASE64" ]]; then
+            echo "Missing RELEASE_KEYSTORE_BASE64 secret" >&2
+            exit 1
+          fi
+          echo "$RELEASE_KEYSTORE_BASE64" | base64 -d > tvtools-release.jks
+          cat > keystore.properties <<EOF
+          storeFile=tvtools-release.jks
+          storePassword=$RELEASE_STORE_PASSWORD
+          keyAlias=$RELEASE_KEY_ALIAS
+          keyPassword=$RELEASE_KEY_PASSWORD
+          EOF
 
-      - name: Upload Debug APK
-        if: ${{ success() && (github.event_name != 'workflow_dispatch' || inputs.build_type == 'all' || inputs.build_type == 'debug') }}
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
-        with:
-          name: tv-tools-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-found: error
-          retention-days: 30
-
-      - name: Build Release APK (unsigned)
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.build_type == 'all' || inputs.build_type == 'release-unsigned' }}
+      - name: Build Signed Release APK
         run: >-
           ./gradlew assembleRelease --stacktrace --console=plain
           -Dorg.gradle.jvmargs="-Xmx2g -XX:MaxMetaspaceSize=512m -Dfile.encoding=UTF-8"
 
-      - name: Upload Release APK (unsigned)
-        if: ${{ success() && (github.event_name != 'workflow_dispatch' || inputs.build_type == 'all' || inputs.build_type == 'release-unsigned') }}
+      - name: Build Debug APK
+        run: >-
+          ./gradlew assembleDebug --stacktrace --console=plain
+          -Dorg.gradle.jvmargs="-Xmx2g -XX:MaxMetaspaceSize=512m -Dfile.encoding=UTF-8"
+
+      - name: Verify release APK signature
+        env:
+          ANDROID_HOME: /usr/local/lib/android/sdk
+        run: >-
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs
+          app/build/outputs/apk/release/app-release.apk | head -4
+
+      - name: Prepare release assets and update manifest
+        id: release_meta
+        run: |
+          set -euo pipefail
+          version_name=$(grep -m1 'versionName = ' app/build.gradle.kts | sed -E 's/.*"(.*)".*/\1/')
+          version_code=$(grep -m1 'versionCode = ' app/build.gradle.kts | sed -E 's/[^0-9]*([0-9]+).*/\1/')
+          app_id=$(grep -m1 'applicationId = ' app/build.gradle.kts | sed -E 's/.*"(.*)".*/\1/')
+          tag="v${version_name}"
+          apk_name="TV-Tools-${tag}-release.apk"
+
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk "dist/${apk_name}"
+          sha256=$(sha256sum "dist/${apk_name}" | awk '{print $1}')
+
+          cat > dist/tv-tools-update.json <<EOF
+          {
+            "schema": 1,
+            "channel": "stable",
+            "versionName": "${version_name}",
+            "versionCode": ${version_code},
+            "packageId": "${app_id}",
+            "apk": "${apk_name}",
+            "sha256": "${sha256}"
+          }
+          EOF
+
+          echo "tag=${tag}" >> "$GITHUB_OUTPUT"
+          echo "version_name=${version_name}" >> "$GITHUB_OUTPUT"
+          echo "apk_path=dist/${apk_name}" >> "$GITHUB_OUTPUT"
+          echo "manifest_path=dist/tv-tools-update.json" >> "$GITHUB_OUTPUT"
+
+      - name: Upload APK artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
-          name: tv-tools-release-unsigned-apk
-          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          name: tv-tools-apks-${{ steps.release_meta.outputs.tag }}
+          path: |
+            ${{ steps.release_meta.outputs.apk_path }}
+            ${{ steps.release_meta.outputs.manifest_path }}
+            app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish GitHub Release
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.publish_release == true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release_meta.outputs.tag }}
+          APK_PATH: ${{ steps.release_meta.outputs.apk_path }}
+          MANIFEST_PATH: ${{ steps.release_meta.outputs.manifest_path }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK_PATH" "$MANIFEST_PATH" --repo "${{ github.repository }}" --clobber
+          else
+            gh release create "$TAG" "$APK_PATH" "$MANIFEST_PATH" \
+              --repo "${{ github.repository }}" \
+              --target "${{ github.sha }}" \
+              --title "TV Tools ${TAG}" \
+              --notes "Signed release build for TV Tools ${TAG} (built and signed via GitHub Actions)."
+          fi
+
+      - name: Clean up signing files
+        if: always()
+        run: rm -f tvtools-release.jks keystore.properties
