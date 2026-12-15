@@ -20,8 +20,8 @@ android {
         applicationId = "com.imbackwithrampage.tvtools"
         minSdk = 26
         targetSdk = 35
-        versionCode = 25
-        versionName = "2.2.10"
+        versionCode = 27
+        versionName = "2.3.0"
         buildConfigField("boolean", "IS_BETA", "false")
         buildConfigField("boolean", "GITHUB_UPDATES", "false")
         manifestPlaceholders["launcherLabel"] = "@string/app_name"
